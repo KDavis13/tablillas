@@ -1,0 +1,272 @@
+/* ==========================================================================
+   CRONOLOGIA DE BAUL — winordie.foroactivo.com  ·  v2
+   Archivo autosuficiente.
+
+   Pestanas por ano, sin JavaScript: radios ocultos + labels + selector ~.
+   Dentro de cada ano, cabeceras de mes con roles y eventos mezclados.
+   Titulares en TLLRegular, la fuente del foro. Iconos Font Awesome Pro.
+   Preparado para 8 anos (cr-a1 ... cr-a8).
+   ========================================================================== */
+
+/* ---------- Ancho completo ---------- */
+
+.post:has(.bl-ancho) .postenv { display: block !important; }
+.post:has(.bl-ancho) .postprofile { display: none !important; }
+.post:has(.bl-ancho) .postbody {
+  display: block !important;
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  flex: 1 1 100% !important;
+  margin: 0 !important;
+  padding-right: 0 !important;
+  border-right: 0 !important;
+}
+
+.tablilla.crono {
+  width: calc(100% - 36px);
+  box-sizing: border-box;
+  padding: 25px;
+}
+
+/* ---------- Pestanas de ano ---------- */
+
+.cr-radio {
+  position: absolute !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  pointer-events: none !important;
+}
+
+.cr-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+}
+
+/* Mismo acabado que .ix-stats span: recuadro con numero grande y etiqueta */
+.cr-tab {
+  flex: 1 1 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 12px 8px;
+  cursor: pointer;
+  border: var(--border2, 1px solid rgba(255,255,255,0.1));
+  border-bottom: 2px solid transparent;
+  background: var(--dbckg2, #101013);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.cr-tab b {
+  font: 30px 'TLLRegular' !important;
+  line-height: 24px !important;
+  color: #888 !important;
+  transition: color 0.2s ease;
+}
+
+.cr-tab i {
+  margin-top: 4px;
+  font: 9px 'Open Sans' !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #666;
+}
+
+.cr-tab:hover { background: var(--dbckg3, #16161a); }
+.cr-tab:hover b { color: #bbb !important; }
+
+#cr-a1:checked ~ .cr-tabs [for="cr-a1"],
+#cr-a2:checked ~ .cr-tabs [for="cr-a2"],
+#cr-a3:checked ~ .cr-tabs [for="cr-a3"],
+#cr-a4:checked ~ .cr-tabs [for="cr-a4"],
+#cr-a5:checked ~ .cr-tabs [for="cr-a5"],
+#cr-a6:checked ~ .cr-tabs [for="cr-a6"],
+#cr-a7:checked ~ .cr-tabs [for="cr-a7"],
+#cr-a8:checked ~ .cr-tabs [for="cr-a8"] {
+  background: var(--dbckg3, #16161a);
+  border-bottom-color: var(--group);
+}
+
+#cr-a1:checked ~ .cr-tabs [for="cr-a1"] b,
+#cr-a2:checked ~ .cr-tabs [for="cr-a2"] b,
+#cr-a3:checked ~ .cr-tabs [for="cr-a3"] b,
+#cr-a4:checked ~ .cr-tabs [for="cr-a4"] b,
+#cr-a5:checked ~ .cr-tabs [for="cr-a5"] b,
+#cr-a6:checked ~ .cr-tabs [for="cr-a6"] b,
+#cr-a7:checked ~ .cr-tabs [for="cr-a7"] b,
+#cr-a8:checked ~ .cr-tabs [for="cr-a8"] b { color: #fff !important; }
+
+/* Paneles */
+.cr-panel { display: none; padding-top: 20px; }
+
+#cr-a1:checked ~ .cr-p1,
+#cr-a2:checked ~ .cr-p2,
+#cr-a3:checked ~ .cr-p3,
+#cr-a4:checked ~ .cr-p4,
+#cr-a5:checked ~ .cr-p5,
+#cr-a6:checked ~ .cr-p6,
+#cr-a7:checked ~ .cr-p7,
+#cr-a8:checked ~ .cr-p8 { display: block; }
+
+/* ---------- Cabeceras de mes ---------- */
+
+.tablilla.crono .tabhead.tabsubhead { margin: 22px 0 12px; }
+.tablilla.crono .tabhead.tabsubhead:first-child { margin-top: 0; }
+
+/* ---------- Entradas ---------- */
+
+.cr-lista { display: flex; flex-direction: column; gap: 8px; }
+
+.cr-item {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto auto;
+  align-items: center;
+  gap: 0 16px;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: var(--border2, 1px solid rgba(255,255,255,0.1));
+  border-left: 2px solid var(--group);
+  background: var(--dbckg2, #101013);
+  transition: background 0.2s ease;
+}
+
+.cr-item:hover { background: var(--dbckg3, #16161a); }
+
+/* Icono de tipo: distingue rol de evento ahora que van mezclados */
+.cr-tipo {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 100%;
+  background: var(--dbckg0, rgba(0,0,0,0.25));
+  font-size: 11px;
+  color: var(--group);
+}
+
+.cr-fecha {
+  font: 10px 'Open Sans' !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #777;
+  white-space: nowrap;
+}
+
+.cr-titulo,
+.cr-titulo:link,
+.cr-titulo:visited {
+  font: 13px 'Open Sans' !important;
+  font-weight: 700 !important;
+  color: white !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid transparent;
+  min-width: 0;
+}
+
+a.cr-titulo:hover { border-bottom-color: var(--group); }
+
+.cr-con {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+  font: 10px 'Open Sans' !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  color: #999;
+  white-space: nowrap;
+}
+
+.cr-con em { color: var(--group); font-size: 11px; }
+
+/* Estado: pildora, mismo acabado que .fcdatos span del expediente */
+.cr-estado {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  font: 9px 'Open Sans' !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: #aaa;
+  background: rgba(255,255,255,0.03);
+}
+
+.cr-abierto .cr-estado { background: var(--group-50); color: #ddd; }
+.cr-cerrado { border-left-color: rgba(255,255,255,0.15); }
+.cr-abandonado { border-left-color: rgba(255,255,255,0.08); opacity: 0.55; }
+.cr-abandonado .cr-titulo { text-decoration: line-through; text-decoration-color: var(--group); }
+
+/* ---------- Eventos: sin enlace, usuario ni estado ---------- */
+
+.cr-item.cr-evento {
+  grid-template-columns: auto auto 1fr;
+  border-left-style: dashed;
+}
+
+.cr-evento .cr-tipo { color: #999; }
+
+.cr-evento .cr-desc {
+  grid-column: 1 / -1;
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: var(--border2, 1px solid rgba(255,255,255,0.1));
+  font-size: 11px;
+  line-height: 1.5;
+  color: #999;
+  text-align: justify;
+}
+
+/* ---------- Bloque de anadir entrada ---------- */
+
+.cr-add { margin-top: 5px; }
+
+.cr-add > b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 12px 'Open Sans';
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--group);
+  margin-bottom: 8px;
+}
+
+.cr-add > p {
+  margin: 0 0 10px !important;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #888;
+}
+
+.tablilla.crono dl.codebox { margin: 0 0 12px !important; }
+
+/* ---------- Movil ---------- */
+
+@media (max-width: 620px) {
+  .tablilla.crono { padding: 15px; }
+  .cr-tab { flex: 1 1 70px; }
+  .cr-item,
+  .cr-item.cr-evento { grid-template-columns: auto 1fr; gap: 6px 12px; }
+  .cr-titulo { grid-column: 2; }
+  .cr-con, .cr-estado { grid-column: 2; justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cr-tab, .cr-item, .cr-tab b { transition: none; }
+}
