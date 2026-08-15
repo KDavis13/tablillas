@@ -1,17 +1,20 @@
 /* ==========================================================================
-   CRONOLOGIA DE BAUL — winordie.foroactivo.com  ·  v2
+   CRONOLOGIA DE BAUL — winordie.foroactivo.com  ·  v4
    Archivo autosuficiente.
 
-   Pestanas por ano, sin JavaScript: radios ocultos + labels + selector ~.
+   Pestanas horizontales por ano, sin JavaScript: radios ocultos + labels.
    Dentro de cada ano, cabeceras de mes con roles y eventos mezclados.
-   Titulares en TLLRegular, la fuente del foro. Iconos Font Awesome Pro.
+   Titulares en TLLRegular. Iconos Font Awesome Pro, que el foro ya carga.
    Preparado para 8 anos (cr-a1 ... cr-a8).
    ========================================================================== */
 
-/* ---------- Ancho completo ---------- */
+/* ---------- Ancho completo ----------------------------------------------
+   Doble clase y !important porque .tablilla trae width:428px fijo.
+   ------------------------------------------------------------------------ */
 
 .post:has(.bl-ancho) .postenv { display: block !important; }
 .post:has(.bl-ancho) .postprofile { display: none !important; }
+
 .post:has(.bl-ancho) .postbody {
   display: block !important;
   float: none !important;
@@ -24,10 +27,19 @@
   border-right: 0 !important;
 }
 
-.tablilla.crono {
-  width: calc(100% - 36px);
-  box-sizing: border-box;
-  padding: 25px;
+.post:has(.bl-ancho) .postbody .content,
+.post:has(.bl-ancho) .postbody .content > div {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+
+.tablilla.crono.crono {
+  width: calc(100% - 36px) !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  margin: 21px auto !important;
+  padding: 25px !important;
 }
 
 /* ---------- Pestanas de ano ---------- */
@@ -37,7 +49,12 @@
   opacity: 0 !important;
   width: 0 !important;
   height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
   pointer-events: none !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
 }
 
 .cr-tabs {
@@ -105,7 +122,7 @@
 #cr-a8:checked ~ .cr-tabs [for="cr-a8"] b { color: #fff !important; }
 
 /* Paneles */
-.cr-panel { display: none; padding-top: 20px; }
+.cr-panel { display: none !important; padding-top: 20px; }
 
 #cr-a1:checked ~ .cr-p1,
 #cr-a2:checked ~ .cr-p2,
@@ -114,12 +131,12 @@
 #cr-a5:checked ~ .cr-p5,
 #cr-a6:checked ~ .cr-p6,
 #cr-a7:checked ~ .cr-p7,
-#cr-a8:checked ~ .cr-p8 { display: block; }
+#cr-a8:checked ~ .cr-p8 { display: block !important; }
 
 /* ---------- Cabeceras de mes ---------- */
 
 .tablilla.crono .tabhead.tabsubhead { margin: 22px 0 12px; }
-.tablilla.crono .tabhead.tabsubhead:first-child { margin-top: 0; }
+.tablilla.crono .cr-panel > .tabhead.tabsubhead:first-child { margin-top: 0; }
 
 /* ---------- Entradas ---------- */
 
@@ -149,7 +166,6 @@
   height: 26px;
   border: 1px solid rgba(255,255,255,0.08);
   border-radius: 100%;
-  background: var(--dbckg0, rgba(0,0,0,0.25));
   font-size: 11px;
   color: var(--group);
 }
@@ -259,14 +275,13 @@ a.cr-titulo:hover { border-bottom-color: var(--group); }
 /* ---------- Movil ---------- */
 
 @media (max-width: 620px) {
-  .tablilla.crono { padding: 15px; }
+  .tablilla.crono.crono { padding: 15px !important; }
   .cr-tab { flex: 1 1 70px; }
   .cr-item,
   .cr-item.cr-evento { grid-template-columns: auto 1fr; gap: 6px 12px; }
-  .cr-titulo { grid-column: 2; }
-  .cr-con, .cr-estado { grid-column: 2; justify-self: start; }
+  .cr-titulo, .cr-con, .cr-estado { grid-column: 2; justify-self: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cr-tab, .cr-item, .cr-tab b { transition: none; }
+  .cr-tab, .cr-tab b, .cr-item { transition: none; }
 }
