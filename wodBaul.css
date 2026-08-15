@@ -1,0 +1,172 @@
+/* ==========================================================================
+   BAUL DE PERSONAJE — indice a ancho completo
+   winordie.foroactivo.com  ·  v2
+
+   Se apoya en las clases que ya existen en el skin de Necromancer:
+     .tablilla   marco doble con outline en --group-50
+     .tabicon    avatar circular con aro
+     .tabhead    titulo en TLLRegular con lineas a los lados
+     .tabtext    texto justificado
+     .fcdatos    pildoras de datos sobre --group-50
+     .ix-sep     separador con filigrana
+     .tabsubtit  pie de tablilla
+
+   Este archivo solo anade: el ancho completo, la rejilla de enlaces
+   y la galeria. Colores y tipografia salen de las variables del skin.
+   ========================================================================== */
+
+/* ---------- A · ANCHO COMPLETO ------------------------------------------
+   Solo en el post que lleve .bl-ancho. Los botones de accion viven en
+   .postheader, fuera de .postenv, asi que no se tocan.
+   ------------------------------------------------------------------------ */
+
+.post:has(.bl-ancho) .postenv { display: block !important; }
+.post:has(.bl-ancho) .postprofile { display: none !important; }
+
+.post:has(.bl-ancho) .postbody {
+  display: block !important;
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  flex: 1 1 100% !important;
+  margin: 0 !important;
+  padding-right: 0 !important;
+  border-right: 0 !important;
+}
+
+/* ---------- B · LA TABLILLA ---------------------------------------------- */
+
+/* Mismo patron que .tablilla.tienda, que ya va a ancho completo. */
+.tablilla.baul {
+  width: calc(100% - 36px);
+  box-sizing: border-box;
+  padding: 25px;
+}
+
+/* .tabicon trae margin:20px y ocupa todo el ancho: lo centramos. */
+.tablilla.baul .tabicon {
+  width: fit-content;
+  margin: 10px auto 15px;
+}
+
+.tablilla.baul .tabhead {
+  margin: 0 0 5px;
+}
+
+.tablilla.baul .tabtext {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+/* Pildoras de datos, centradas bajo el texto. */
+.tablilla.baul .fcdatos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tablilla.baul .ix-sep {
+  margin: 20px 0;
+}
+
+/* ---------- Rejilla de enlaces ---------- */
+
+.bl-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+/* Mismo acabado que .ix-links a, pero con contenido dentro. */
+.bl-link {
+  display: block;
+  border: var(--border2, 1px solid rgba(255,255,255,0.1));
+  background: var(--dbckg2, #101013);
+  box-sizing: border-box;
+  padding: 12px 14px;
+  text-decoration: none;
+  border-left: 2px solid var(--group);
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.bl-link:hover {
+  background: var(--dbckg3, #16161a);
+  transform: translateX(3px);
+}
+
+.bl-link b {
+  display: block;
+  font: 13px 'Open Sans';
+  font-weight: 700;
+  text-transform: uppercase;
+  color: white !important;
+}
+
+.bl-link i {
+  display: block;
+  font: 10px 'Open Sans';
+  font-weight: 700;
+  font-style: normal;
+  text-transform: uppercase;
+  color: #888;
+  margin-top: 3px;
+}
+
+.bl-link em {
+  display: block;
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1.45;
+  color: #999;
+  margin-top: 6px;
+}
+
+/* Enlace aun sin destino */
+.bl-link.bl-vacio {
+  border-left-color: var(--border2, rgba(255,255,255,0.1));
+  opacity: 0.45;
+}
+
+/* ---------- Galeria ---------- */
+
+.bl-gal {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 10px;
+}
+
+.bl-foto {
+  aspect-ratio: 3 / 4;
+  border: var(--border2, 1px solid rgba(255,255,255,0.1));
+  background: var(--dbckg3, #16161a);
+  overflow: hidden;
+}
+
+.bl-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  filter: saturate(0.8) brightness(0.86);
+  transition: filter 0.4s ease, transform 0.6s ease;
+}
+
+.bl-foto:hover img {
+  filter: saturate(1) brightness(1);
+  transform: scale(1.05);
+}
+
+/* ---------- Movil ---------- */
+
+@media (max-width: 620px) {
+  .tablilla.baul { padding: 15px; }
+  .bl-links { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bl-link, .bl-foto img { transition: none; }
+  .bl-link:hover, .bl-foto:hover img { transform: none; }
+}
