@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap');
+/* Mensaje por cuervo · Poniente — Lannita Codes (https://lannitacodes.tumblr.com/) · v1
+   Iconos: Lannita Icons (https://icons.lannitacodes.es) · CC BY 4.0, mención obligatoria. */
+.lcr{box-sizing:border-box;width:500px;max-width:100%;margin:12px auto;text-align:left;color:#2e1f12;font:400 18px/1.55 'IM Fell English',Georgia,serif}
+.lcr *{box-sizing:border-box}
+.lcr br{display:none}
+.lcr .lcr-txt br{display:inline}
+/* Rodillos y pergamino */
+.lcr .lcr-rollo{height:20px;border-radius:10px;background:linear-gradient(#5e4329,#b8966a 30%,#e6d2ab 48%,#a07c52 72%,#4f3720);box-shadow:0 3px 5px rgba(0,0,0,.35)}
+.lcr .lcr-papel{position:relative;margin:-6px 14px;padding:30px 34px 26px;background:radial-gradient(ellipse at 45% 35%,#f1e5c8,#e4d1a7 55%,#c9ab76);box-shadow:inset 0 0 45px rgba(105,65,25,.4),inset 0 10px 12px -8px rgba(60,35,10,.45),inset 0 -10px 12px -8px rgba(60,35,10,.45)}
+/* Texto */
+.lcr .lcr-ruta{text-align:center;font:400 13px/1.4 'IM Fell English SC',Georgia,serif;letter-spacing:3px;color:#6b4a2b}
+.lcr .lcr-ruta b{font-weight:400;color:#3a2614}
+.lcr .lcr-orla{display:flex;align-items:center;gap:10px;margin:10px 30px 18px;color:#8a6a45}
+.lcr .lcr-orla:before,.lcr .lcr-orla:after{content:"";flex:1;height:1px;background:currentColor}
+.lcr .lcr-orla i{width:7px;height:7px;transform:rotate(45deg);border:1px solid currentColor}
+.lcr .lcr-para{font-style:italic;font-size:20px;margin:0 0 10px}
+.lcr .lcr-txt{text-align:justify;hyphens:auto}
+.lcr .lcr-firma{margin:16px 0 0;text-align:right;font-style:italic;font-size:20px}
+.lcr .lcr-firma small{display:block;font:400 12px/1.4 'IM Fell English SC',Georgia,serif;letter-spacing:2px;font-style:normal;color:#6b4a2b}
+/* Lacre */
+.lcr .lcr-sello{position:relative;display:flex;align-items:center;justify-content:center;width:66px;height:66px;margin:18px auto 0;border-radius:47% 53% 50% 50%/53% 46% 54% 47%;background:radial-gradient(circle at 35% 30%,var(--s1),var(--s2) 55%,var(--s3));box-shadow:0 2px 3px rgba(0,0,0,.4),inset 0 0 0 6px rgba(0,0,0,.14),inset 0 0 0 8px rgba(255,255,255,.07);font:400 30px/1 'IM Fell English SC',Georgia,serif;color:var(--tinta);text-shadow:0 1px 0 rgba(255,255,255,.22),0 -1px 0 rgba(0,0,0,.25);--s1:#c0392b;--s2:#8e1b1b;--s3:#5a0f0f;--tinta:rgba(0,0,0,.38)}
+/* Emblema: <i class="li-lobo"></i> o cualquier icono con --li-icon */
+.lcr .lcr-sello i{display:block;width:60%;height:60%;filter:drop-shadow(0 1px 0 rgba(255,255,255,.28)) drop-shadow(0 -1px 0 rgba(0,0,0,.3))}
+.lcr .lcr-sello i:before{content:"";display:block;width:100%;height:100%;background:var(--tinta);-webkit-mask:var(--li-icon) center/contain no-repeat;mask:var(--li-icon) center/contain no-repeat}
+.lcr .lcr-sello img{width:62%;height:62%;object-fit:contain;opacity:.45;filter:brightness(0)}
+/* Estados: roto y sin sello */
+.lcr.lcr-roto .lcr-sello:after{content:"";position:absolute;left:47%;top:-3px;bottom:-3px;width:3px;background:#dcc79d;transform:rotate(22deg);box-shadow:-1px 0 0 rgba(0,0,0,.2)}
+.lcr.lcr-sinsello .lcr-sello{background:none;box-shadow:none;border:2px dashed rgba(110,75,40,.4);color:transparent;text-shadow:none}
+.lcr.lcr-sinsello .lcr-sello i,.lcr.lcr-sinsello .lcr-sello img{display:none}
+/* Firma de Lannita Codes */
+.lcr a.lcr-cred{position:absolute;right:12px;bottom:6px;display:flex;align-items:center;gap:4px;padding:0;background:none!important;border:0!important;font:400 10px/1 'IM Fell English SC',Georgia,serif;letter-spacing:1px;color:#6b4a2b!important;text-decoration:none!important;opacity:.4;transition:opacity .2s}
+.lcr a.lcr-cred:hover{opacity:.85}
+.lcr .lcr-cred img{width:13px;height:13px;filter:grayscale(1)}
+@media(max-width:420px){.lcr .lcr-papel{padding:24px 20px 22px}.lcr .lcr-orla{margin:10px 10px 16px}}
+/* Colores de lacre: s-<color> */
+.lcr .s-rojo{--s1:#c0392b;--s2:#8e1b1b;--s3:#5a0f0f}
+.lcr .s-carmesi{--s1:#d1323f;--s2:#9e1426;--s3:#610a16}
+.lcr .s-granate{--s1:#9c2a3a;--s2:#6b1424;--s3:#3e0a14}
+.lcr .s-burdeos{--s1:#8a2f45;--s2:#5c1a2c;--s3:#350d19}
+.lcr .s-coral{--s1:#f07a63;--s2:#cf4e38;--s3:#8f2e1f}
+.lcr .s-naranja{--s1:#f0913a;--s2:#c8641a;--s3:#7d3c0c}
+.lcr .s-ambar{--s1:#f2b54a;--s2:#c98a1c;--s3:#7f540c}
+.lcr .s-oro{--s1:#e8c25a;--s2:#b38a24;--s3:#6e5212}
+.lcr .s-mostaza{--s1:#d6b343;--s2:#a1801f;--s3:#5f4b10}
+.lcr .s-bronce{--s1:#c9925a;--s2:#94622d;--s3:#583815}
+.lcr .s-cobre{--s1:#d27f52;--s2:#a2502a;--s3:#612e14}
+.lcr .s-marron{--s1:#9a6b45;--s2:#6b4423;--s3:#3d2512}
+.lcr .s-chocolate{--s1:#6e4a35;--s2:#47291a;--s3:#25140b}
+.lcr .s-arena{--s1:#e3cc9c;--s2:#b99c66;--s3:#76603a}
+.lcr .s-verde{--s1:#4f8a4a;--s2:#2b5a28;--s3:#163315}
+.lcr .s-oliva{--s1:#8f9a4a;--s2:#626c26;--s3:#383e12}
+.lcr .s-esmeralda{--s1:#3fae74;--s2:#1f7a4a;--s3:#0e4628}
+.lcr .s-jade{--s1:#5fb59c;--s2:#2f826b;--s3:#174a3c}
+.lcr .s-verdemar{--s1:#4aa3a0;--s2:#22706e;--s3:#0f403f}
+.lcr .s-turquesa{--s1:#45c1c9;--s2:#16919a;--s3:#0a545a}
+.lcr .s-celeste{--s1:#8cc4ec;--s2:#4f93c8;--s3:#285a82}
+.lcr .s-azul{--s1:#4f78b0;--s2:#2b4d80;--s3:#162a4a}
+.lcr .s-marino{--s1:#3b5585;--s2:#1d3157;--s3:#0d1a30}
+.lcr .s-indigo{--s1:#5c5bb0;--s2:#36347e;--s3:#1b1a49}
+.lcr .s-lavanda{--s1:#b6a2dc;--s2:#8a71bb;--s3:#54427a}
+.lcr .s-morado{--s1:#8a5aa8;--s2:#5a3278;--s3:#321a45}
+.lcr .s-ciruela{--s1:#7f3f6c;--s2:#552247;--s3:#301127}
+.lcr .s-rosa{--s1:#ec9bb2;--s2:#cc6584;--s3:#8a3a53}
+.lcr .s-magenta{--s1:#d4489a;--s2:#a01f6c;--s3:#5e0e3e}
+.lcr .s-negro{--s1:#55524e;--s2:#2a2826;--s3:#121110}
+.lcr .s-gris{--s1:#9a9da2;--s2:#6c7076;--s3:#3e4146}
+.lcr .s-plata{--s1:#d6d8db;--s2:#9a9ea4;--s3:#5d6166}
+.lcr .s-blanco{--s1:#fbf8f1;--s2:#ddd6c6;--s3:#a59c88}
+/* Color del emblema o la letra: t-<color> */
+.lcr .t-oro{--tinta:#f3d27a}
+.lcr .t-plata{--tinta:#e4e6ea}
+.lcr .t-blanco{--tinta:#fffdf6}
+.lcr .t-negro{--tinta:#141210}
+.lcr .t-rojo{--tinta:#a3161b}
+.lcr .t-azul{--tinta:#1e3f74}
+.lcr .t-verde{--tinta:#1f4d22}
+.lcr .t-naranja{--tinta:#d9641a}
+/* Casas de Poniente: lacre + color del emblema + emblema por defecto */
+.lcr .s-stark{--s1:#a5aab0;--s2:#6f747a;--s3:#3c4045;--tinta:#f4f5f6;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/wolf.svg")}
+.lcr .s-lannister{--s1:#d1323f;--s2:#9e1426;--s3:#610a16;--tinta:#f3d27a;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/lion.svg")}
+.lcr .s-baratheon{--s1:#f2cf5c;--s2:#c49a22;--s3:#7a5e10;--tinta:#141210;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/stag.svg")}
+.lcr .s-targaryen{--s1:#4a4644;--s2:#221f1e;--s3:#0d0c0b;--tinta:#c0241f;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/dragon.svg")}
+.lcr .s-greyjoy{--s1:#4a4644;--s2:#221f1e;--s3:#0d0c0b;--tinta:#e8c25a;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/kraken.svg")}
+.lcr .s-tyrell{--s1:#5a9a4f;--s2:#2f6a2a;--s3:#173a15;--tinta:#f3d27a;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/rose.svg")}
+.lcr .s-martell{--s1:#f6a142;--s2:#d9701e;--s3:#8a420c;--tinta:#a3161b;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/sun.svg")}
+.lcr .s-tully{--s1:#5b86c4;--s2:#2e5694;--s3:#162f57;--tinta:#e4e6ea;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/leaping-fish.svg")}
+.lcr .s-arryn{--s1:#a9d2f0;--s2:#5f9fd0;--s3:#2d6390;--tinta:#fffdf6;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/crescent-moon.svg")}
+.lcr .s-frey{--s1:#b9bec6;--s2:#848b96;--s3:#4d535c;--tinta:#1e3f74;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/tower.svg")}
+.lcr .s-mormont{--s1:#4f8a4a;--s2:#2b5a28;--s3:#163315;--tinta:#141210;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/bear.svg")}
+.lcr .s-tarly{--s1:#4f8a4a;--s2:#2b5a28;--s3:#163315;--tinta:#a3161b;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/hunter.svg")}
+.lcr .s-velaryon{--s1:#4aa3a0;--s2:#22706e;--s3:#0f403f;--tinta:#e4e6ea;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/seahorse.svg")}
+.lcr .s-hightower{--s1:#a5aab0;--s2:#6f747a;--s3:#3c4045;--tinta:#fffdf6;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/tower.svg")}
+.lcr .s-dayne{--s1:#b6a2dc;--s2:#8a71bb;--s3:#54427a;--tinta:#fffdf6;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/star.svg")}
+.lcr .s-florent{--s1:#e3cc9c;--s2:#b99c66;--s3:#76603a;--tinta:#a3161b;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/fox.svg")}
+.lcr .s-karstark{--s1:#4a4644;--s2:#221f1e;--s3:#0d0c0b;--tinta:#fffdf6;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/sun.svg")}
+.lcr .s-guardia{--s1:#4a4644;--s2:#221f1e;--s3:#0d0c0b;--tinta:#e4e6ea;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/raven.svg")}
+.lcr .s-ciudadela{--s1:#a5aab0;--s2:#6f747a;--s3:#3c4045;--tinta:#141210;--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/maester.svg")}
+/* Iconos de Lannita Icons (estilo heráldico): li-<nombre> */
+.lcr .li-wolf{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/wolf.svg")}
+.lcr .li-lion{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/lion.svg")}
+.lcr .li-stag{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/stag.svg")}
+.lcr .li-dragon{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/dragon.svg")}
+.lcr .li-kraken{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/kraken.svg")}
+.lcr .li-rose{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/rose.svg")}
+.lcr .li-sun{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/sun.svg")}
+.lcr .li-leaping-fish{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/leaping-fish.svg")}
+.lcr .li-crescent-moon{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/crescent-moon.svg")}
+.lcr .li-eagle{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/eagle.svg")}
+.lcr .li-tower{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/tower.svg")}
+.lcr .li-bear{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/bear.svg")}
+.lcr .li-hunter{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/hunter.svg")}
+.lcr .li-seahorse{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/seahorse.svg")}
+.lcr .li-star{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/star.svg")}
+.lcr .li-fox{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/fox.svg")}
+.lcr .li-raven{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/raven.svg")}
+.lcr .li-flying-raven{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/flying-raven.svg")}
+.lcr .li-maester{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/maester.svg")}
+.lcr .li-horse{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/horse.svg")}
+.lcr .li-boar{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/boar.svg")}
+.lcr .li-bull{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/bull.svg")}
+.lcr .li-ram{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/ram.svg")}
+.lcr .li-goat{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/goat.svg")}
+.lcr .li-heron{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/heron.svg")}
+.lcr .li-swan{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/swan.svg")}
+.lcr .li-griffin{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/griffin.svg")}
+.lcr .li-unicorn{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/unicorn.svg")}
+.lcr .li-pegasus{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/pegasus.svg")}
+.lcr .li-leopard{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/leopard.svg")}
+.lcr .li-scorpion{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/scorpion.svg")}
+.lcr .li-serpent{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/serpent.svg")}
+.lcr .li-dolphin{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/dolphin.svg")}
+.lcr .li-martlet{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/martlet.svg")}
+.lcr .li-rooster{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/rooster.svg")}
+.lcr .li-squirrel{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/squirrel.svg")}
+.lcr .li-crown{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/crown.svg")}
+.lcr .li-castle{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/castle.svg")}
+.lcr .li-swords{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/swords.svg")}
+.lcr .li-spear{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/spear.svg")}
+.lcr .li-trident{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/trident.svg")}
+.lcr .li-mailed-fist{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/mailed-fist.svg")}
+.lcr .li-oak{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/oak.svg")}
+.lcr .li-oak-leaf{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/oak-leaf.svg")}
+.lcr .li-acorn{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/acorn.svg")}
+.lcr .li-wheat{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/wheat.svg")}
+.lcr .li-fleur-de-lis{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/fleur-de-lis.svg")}
+.lcr .li-six-star{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/six-star.svg")}
+.lcr .li-holy-sun{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/holy-sun.svg")}
+.lcr .li-chalice{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/chalice.svg")}
+.lcr .li-key{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/key.svg")}
+.lcr .li-anchor{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/anchor.svg")}
+.lcr .li-medieval-ship{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/medieval-ship.svg")}
+.lcr .li-mountains{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/mountains.svg")}
+.lcr .li-lightning{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/lightning.svg")}
+.lcr .li-heart{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/heart.svg")}
+.lcr .li-scales{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/scales.svg")}
+.lcr .li-lannita-icons{--li-icon:url("https://icons.lannitacodes.es/icons/heraldic/lannita-icons.svg")}
+/* t-<color> también cambia el emblema de una casa */
+.lcr .lcr-sello.t-oro{--tinta:#f3d27a}
+.lcr .lcr-sello.t-plata{--tinta:#e4e6ea}
+.lcr .lcr-sello.t-blanco{--tinta:#fffdf6}
+.lcr .lcr-sello.t-negro{--tinta:#141210}
+.lcr .lcr-sello.t-rojo{--tinta:#a3161b}
+.lcr .lcr-sello.t-azul{--tinta:#1e3f74}
+.lcr .lcr-sello.t-verde{--tinta:#1f4d22}
+.lcr .lcr-sello.t-naranja{--tinta:#d9641a}
