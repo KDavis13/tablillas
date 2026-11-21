@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs><radialGradient id="g" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#b9bec6"/><stop offset=".55" stop-color="#848b96"/><stop offset="1" stop-color="#4d535c"/></radialGradient></defs>
+<path d="M32 3C48 2.5 61.5 15 61 32.5 60.5 48 48.5 61.5 31 61 15 60.5 2.5 48 3 31.5 3.5 15.5 16 3.5 32 3Z" fill="url(#g)"/>
+<path d="M32 8.5C45 8 55.8 18.5 55.5 32.3 55.2 44.5 45.5 55.8 31.2 55.5 18.5 55.2 8.2 45 8.5 31.6 8.8 18.5 19 9 32 8.5Z" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="2"/>
+<svg x="14" y="14" width="36" height="36" viewBox="0 0 64 64">
+
+<defs><mask id="frey-li-tower-heraldic-cut" maskUnits="userSpaceOnUse" x="-64" y="-64" width="192" height="192" style="mask-type:luminance"><rect x="-64" y="-64" width="192" height="192" fill="white"/><g fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round"><path d="M29 36v-4a3 3 0 0 1 6 0v4Z M28 58v-8a4 4 0 0 1 8 0v8 M22 44h20" stroke-width="2.5"/></g></mask></defs><g stroke="#1e3f74" stroke-linecap="round" stroke-linejoin="round"><path d="M22 58V24h20v34Z M18 24V12h5v4h5v-4h8v4h5v-4h5v12Z" fill="#1e3f74" stroke-width="2" mask="url(#frey-li-tower-heraldic-cut)"/><path d="M32 12V3 M8 58h48" fill="none" stroke-width="3.2"/><path d="M32 3h9l-2.5 2.5L41 8H32Z" fill="#1e3f74" stroke-width="1.6"/></g>
+</svg></svg>
