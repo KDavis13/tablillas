@@ -20,10 +20,10 @@ Para usarla, abre el archivo, copia todo su contenido y pégalo en el mensaje. H
 
 Si prefieres poner el CSS una sola vez para todo el foro, pega `cuervo.css` en *Panel de administración > Visualización > Imágenes y colores > Colores > Hoja de estilo CSS*. Tiene que ir al principio de la hoja, por el `@import` de las fuentes. Después, en cada mensaje basta con el HTML, sin el `<link>`.
 
-El enlace del CSS apunta a la versión `cuervo-v1`:
+El enlace del CSS apunta a la versión 1, fijada a una versión concreta del repo:
 
 ```
-https://cdn.jsdelivr.net/gh/KDavis13/tablillas@cuervo-v1/cuervo-poniente/cuervo.css
+https://cdn.jsdelivr.net/gh/KDavis13/tablillas@27e1a6b2cdc86d7ed10a0dff7aacd11aa98200b8/cuervo-poniente/cuervo.css
 ```
 
 Esa versión no cambia nunca, así que los mensajes ya publicados no se estropean. Las versiones nuevas saldrán con otro número.
