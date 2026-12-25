@@ -11,14 +11,14 @@
        avatar:  ['selector del avatar en la página de perfil'],
        bloques: [{ caja:'.mi-ficha', enlace:'a.mi-nombre', imagen:'.mi-foto img' }]
      };
-   Por defecto entienden las fichas de Relaciones (wom-rl). */
+   Por defecto entienden las tarjetas de Relaciones (wom-rl), la del staff y la de fichas. */
 (function () {
   var cfg = window.TABLILLAS_AVATARES || {};
   var avatares = [].concat(cfg.avatar || [], [
     '#profile-advanced-right .module .inner img',
     '.profile-avatar img', '#profile-advanced-right img', 'dl.avatar img'
   ]);
-  var bloques = [{ caja: '.wom-rl__ficha', enlace: 'a.wom-rl__nombre', imagen: '.wom-rl__camafeo img' }]
+  var bloques = [{ caja: '.wom-rl__tarjeta', enlace: 'a.wom-rl__nombre', imagen: '.wom-rl__camafeo img' }]
     .concat(cfg.bloques || []);
   var cache = {};
 
